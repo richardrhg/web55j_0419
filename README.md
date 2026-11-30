@@ -246,10 +246,29 @@ C:\xampp\htdocs\web55j_0419\
 
 - **官方頁面**：[第55屆全國技能競賽賽前公告試題資料](https://www.wdasec.gov.tw/News_Content.aspx?n=BE1CD914D1A8176B&s=5981855C5A245053&sms=FDDD385F34312990)
 - **下載項目**：
-  - `55-17網頁技術.zip`（青年組）
-  - `55-J17網頁技術.zip`（青少年組）
+  - `55-17網頁技術.zip`（青年組）- 可至官網下載
+  - `55-J17網頁技術.zip`（青少年組）- ✅ **已收錄於本 repository**
 - **公告時間**：114年4月10日起陸續公告
 - **更新期限**：至 5月31日前
+
+### 本 Repository 已收錄試題
+
+**路徑**：`試題/55屆全國賽-J17/`
+
+已下載並收錄第 55 屆全國技能競賽青少年組（J17）網頁技術職類試題：
+
+| 檔案名稱 | 說明 | 格式 |
+|---------|------|------|
+| `表件04-競賽試題及說明_ok.pdf` | **完整競賽試題與評分標準**（主要試題） | PDF |
+| `J17網頁技術_競賽項目活動時程報表.pdf` | 競賽時間表與流程 | PDF |
+| `表件05-注意事項與競賽日程表_ok.doc` | 競賽注意事項與詳細日程 | DOC |
+| `表件08-材料表_OK.docx` | 競賽提供材料清單 | DOCX |
+| `表件09-場地設備準備表_V2.pdf` | 競賽場地與設備規格 | PDF |
+| `表件10-選手自備工具表_OK.doc` | 選手可攜帶工具清單 | DOC |
+
+**檔案來源**：勞動部勞動力發展署技能檢定中心  
+**下載日期**：2026年11月30日  
+**原始檔案**：`55-J17網頁技術.zip`（682KB）
 
 ### 分區賽試題
 
@@ -265,7 +284,9 @@ C:\xampp\htdocs\web55j_0419\
   - [第 55 屆北區分區賽簡章](https://ws.wda.gov.tw/Download.ashx?n=44CQ5YyX5Y2A44CR56ysNTXlsYblhajlnIvmioDog73nq7bos73liIbljYDmioDog73nq7bos73nsKHnq6AucGRm&u=LzAwMS9VcGxvYWQvMzMxL3JlbGZpbGUvMTAyNDgvMTc1NzU1LzJlZTA5MTEzLTI0MGMtNDQ4Ny04YzRmLTAzYTEzMjllN2U3ZS5wZGY%3D)
   - [第 55 屆南區分區賽簡章](https://ws.wda.gov.tw/Download.ashx?n=4piF56ysNTXlsYblhajlnIvmioDog73nq7bos73ljZfljYDliIbljYDmioDog73nq7bos73nsKHnq6AoMTEzMTIxMueJiCkucGRm&u=LzAwMS9VcGxvYWQvMzExL3JlbGZpbGUvOTM3Mi8xNzYxNjMvMjg0NDkzMzMtOGQ2Yi00ODVhLWE2ZjEtYzZiZjAzNDhmMjBmLnBkZg%3D%3D)
 
-**詳細試題資訊請參閱**：[試題/試題說明.md](試題/試題說明.md)
+**詳細試題資訊請參閱**：
+- [試題/試題說明.md](試題/試題說明.md) - 官方試題來源與申請方式
+- [試題/55屆全國賽-J17/](試題/55屆全國賽-J17/) - 已下載的青少年組試題檔案
 
 ---
 
