@@ -285,7 +285,7 @@ C:\xampp\htdocs\web55j_0419\
   - [第 55 屆南區分區賽簡章](https://ws.wda.gov.tw/Download.ashx?n=4piF56ysNTXlsYblhajlnIvmioDog73nq7bos73ljZfljYDliIbljYDmioDog73nq7bos73nsKHnq6AoMTEzMTIxMueJiCkucGRm&u=LzAwMS9VcGxvYWQvMzExL3JlbGZpbGUvOTM3Mi8xNzYxNjMvMjg0NDkzMzMtOGQ2Yi00ODVhLWE2ZjEtYzZiZjAzNDhmMjBmLnBkZg%3D%3D)
 
 **詳細試題資訊請參閱**：
-- [試題/試題說明.md](試題/試題說明.md) - 官方試題來源與申請方式
+- [試題/試題說明.md](試題/試題說明.md) - 官方試題來源說明
 - [試題/55屆全國賽-J17/](試題/55屆全國賽-J17/) - 已下載的青少年組試題檔案
 
 ---
@@ -299,7 +299,6 @@ C:\xampp\htdocs\web55j_0419\
 
 ### 競賽資訊
 - [第 55 屆全國技能競賽計畫](https://ws.wda.gov.tw/Download.ashx?n=MTE05bm05bqm5YWo5ZyL5oqA6IO956u26LO96KiI55WrKOaguOWumuWFrOWRiueJiCkucGRm&u=LzAwMS9VcGxvYWQvMzMxL3JlbGZpbGUvMTAyNDgvMTc1NTExLzRmYTJlMWRjLWExZWItNDI5Zi05YWZhLTAzOGZlMmNlMjJjMS5wZGY%3D)
-- [技能競賽歷屆試題申請](https://www.wdasec.gov.tw/) - 聯絡 angelchien18@wda.gov.tw
 
 ### 技術參考
 - [PHP 官方文件](https://www.php.net/manual/zh/)
